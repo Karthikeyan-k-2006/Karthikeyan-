@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background: #f0f2f5;
+}
+
+/* Navbar */
+.navbar {
+    background: #111;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+/* Cards */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    width: 250px;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* Buttons */
+.actions {
+    margin-top: 10px;
+}
+
+.edit {
+    background: green;
+    color: white;
+    padding: 5px 10px;
+    text-decoration: none;
+}
+
+.delete {
+    background: red;
+    color: white;
+    padding: 5px 10px;
+    text-decoration: none;
+}
+
+/* Form */
+.form-box {
+    width: 300px;
+    margin: 50px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: black;
+    color: white;
+    border: none;
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <h2>🚖 Uber App</h2>
+    <a href="/">Home</a>
+    <a href="/add_page">Add Customer</a>
+</div>
+
+<div class="container">
+    {% for row in customers %}
+    <div class="card">
+        <h3>{{row[0]}}</h3>
+        <p>📞 {{row[1]}}</p>
+        <p>💰 ₹{{row[2]}}</p>
+        <p>📍 {{row[3]}}</p>
+
+        <div class="actions">
+            <a href="/edit/{{row[1]}}" class="edit">Edit</a>
+            <a href="/delete/{{row[1]}}" class="delete">Delete</a>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+
+</body>
+</html>
